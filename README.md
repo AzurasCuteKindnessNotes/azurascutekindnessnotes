@@ -1,5 +1,4 @@
-## Hi there 👋
-
+(https://azuras-cute-kindness-notes.jimdosite.com/)
 <!--
 **AzurasCuteKindnessNotes/azurascutekindnessnotes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
